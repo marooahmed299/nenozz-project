@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Love you Hanontyy ❣️</title>
+
+<style>
+body{
+margin:0;
+font-family:Segoe UI;
+background:radial-gradient(circle,#0f0c29,#000);
+color:white;
+overflow:hidden;
+}
+
+/* خلفية */
+.bg{position:fixed;width:100%;height:100%;pointer-events:none;}
+.star{position:absolute;width:2px;height:2px;background:white;animation:move linear infinite;}
+@keyframes move{from{transform:translateY(100vh);}to{transform:translateY(-10vh);}}
+
+/* عناصر */
+.float{position:absolute;font-size:20px;animation:float 8s linear infinite;}
+@keyframes float{from{transform:translateY(100vh);}to{transform:translateY(-10vh);}}
+
+/* الصفحات */
+.container{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+z-index:1;
+position:relative;
+}
+
+.card{
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(20px);
+border-radius:25px;
+padding:30px;
+width:90%;
+max-width:420px;
+text-align:center;
+box-shadow:0 0 40px rgba(255,255,255,0.2);
+}
+
+/* تايمر */
+.timer{
+display:flex;
+justify-content:space-between;
+gap:8px;
+margin:20px 0;
+}
+.box{
+flex:1;
+background:rgba(255,255,255,0.12);
+padding:15px;
+border-radius:15px;
+font-size:18px;
+}
+.label{font-size:12px;opacity:0.7;margin-top:5px;}
+
+button{
+margin-top:20px;
+width:100%;
+padding:14px;
+border:none;
+border-radius:30px;
+background:linear-gradient(45deg,#ff4dff,#7b2cff);
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+.hidden{display:none;}
+.star-btn{font-size:90px;cursor:pointer;}
+
+/* كلام كبير */
+.big-text{
+max-height:65vh;
+overflow-y:auto;
+line-height:2;
+text-align:right;
+padding:10px;
+}
+
+/* صفحة الأغنية */
+.song-page{height:100vh;overflow-y:auto;}
+
+.scroll-text{
+margin-top:20px;
+opacity:0.8;
+}
+
+/* الأمنيات */
+.wishes{
+margin-top:100vh;
+text-align:center;
+padding:20px;
+}
+
+.wish-title{
+font-size:22px;
+margin-bottom:20px;
+}
+
+.wish-box{
+background:rgba(255,255,255,0.1);
+padding:15px;
+border-radius:15px;
+margin:10px 0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg" id="bg"></div>
+
+<!-- 1 -->
+<div class="container" id="p1">
+<div class="card">
+<h2>Love you Hanontyy ❣️</h2>
+
+<div class="timer">
+<div class="box"><div id="d">294</div><div class="label">Days</div></div>
+<div class="box"><div id="h">16</div><div class="label">Hours</div></div>
+<div class="box"><div id="m">50</div><div class="label">Minutes</div></div>
+<div class="box"><div id="s">40</div><div class="label">Seconds</div></div>
+</div>
+
+<button onclick="go(1,2)">Next ➜</button>
+</div>
+</div>
+
+<!-- 2 -->
+<div class="container hidden" id="p2">
+<div class="card">
+<h2>اضغط على النجمة 🌟</h2>
+<div class="star-btn" onclick="go(2,3)">🌟</div>
+</div>
+</div>
+
+<!-- 3 -->
+<div class="container hidden" id="p3">
+<div class="card">
+<div class="big-text">
+وحشتيني يا نينوززز وحشتيني و وحشتني كل حاجه فيكي عارف انك ممكن تكوني مضايقه مني شويه و كده رغم ان الي مضايق منك بس مش موضوعنا دلوقتي عشان مش مهم المهم انك وحشتيني اوي و متضايق عشان بقالنا كذا يوم مبنتكلمش و كده بس مش عايزك تضايقي مني انتي عارفه انتي ايه بنسبالي و كده كده عمرك ما هتهوني عليا و انتي عارفه كده بحبك اوي اوي و وربنا يخليكي ليااا يا حنونتي و بعدين اليوم وحش اوي من غير صداعك يبنتي و بعدين ايه مقولتليش علي دلع برضو يا حموكشه مش ناسيها دي يا جزمه بس اشطا اشطا هرجع اقطع معاكي تاني ربنا يخليكي ليا يا نور عيني و ميحرمنيش منك 🤍🤍🌍👩🏻‍🤝‍👨🏼
+</div>
+
+<button onclick="go(3,4)">Next</button>
+</div>
+</div>
+
+<!-- 4 -->
+<div class="song-page hidden" id="p4">
+
+<div class="container">
+<div class="card">
+<h3>أغنية ليكي 🎵</h3>
+
+<div style="font-size:50px;cursor:pointer" onclick="document.getElementById('song').play()">▶️</div>
+
+<audio id="song">
+<source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<p class="scroll-text">⬇️ اطلع عشان تشوف الباقي بسرعه⬇️</p>
+</div>
+</div>
+
+<!-- الأمنيات -->
+<div class="wishes">
+<div class="wish-title">🤍 أمنياتي ليكي</div>
+
+<div class="wish-box">🤍 تفضلي دايما معايا كل ثانيه </div>
+<div class="wish-box">🌟 تحققي كل اللي نفسك فيه</div>
+<div class="wish-box">🤙🏼 نخرج سوا يارب </div>
+<div class="wish-box">💕 ربنا يخليكي ليا</div>
+<div class="wish-box">❤️ تصدعيني دايماً </div>
+<div class="wish-box">❤️ متبعديش عني خالص </div>
+<div class="wish-box">❤️ معايا في كل خطواتي الجايه </div>
+<div class="wish-box">❤️ و اخر حاجه تبطلي تخلف ياريت</div>
+🤍 بس كده بحبك اويي و صنع ايدايا لنور عينيا ولله 🤍
+</div>
+
+
+</div>
+
+<script>
+// تايمر
+let d=294,h=16,m=50,s=40;
+setInterval(()=>{
+s++;
+if(s==60){s=0;m++;}
+if(m==60){m=0;h++;}
+if(h==24){h=0;d++;}
+
+dEl.innerText=d;
+hEl.innerText=h;
+mEl.innerText=m;
+sEl.innerText=s;
+},1000);
+
+let dEl=document.getElementById("d");
+let hEl=document.getElementById("h");
+let mEl=document.getElementById("m");
+let sEl=document.getElementById("s");
+
+// خلفية عناصر (نجوم + قلوب + كوكب + ايموجي)
+let emojis=["❤️","🌍","👩🏻‍🤝‍👨🏼"];
+
+for(let i=0;i<100;i++){
+let e=document.createElement("div");
+e.className="float";
+e.innerText=emojis[Math.floor(Math.random()*emojis.length)];
+e.style.left=Math.random()*100+"%";
+e.style.fontSize=(15+Math.random()*20)+"px";
+e.style.animationDuration=(5+Math.random()*5)+"s";
+bg.appendChild(e);
+}
+
+// تنقل
+function go(a,b){
+document.getElementById("p"+a).classList.add("hidden");
+document.getElementById("p"+b).classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
